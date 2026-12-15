@@ -87,8 +87,8 @@ deas <- readRDS("objects/DEA_CRS2025.rds")
 
 ### Cycling genes in Control group
 ```{r}
-ctrl_genes <- rownames(subset(deas$stage.Total_AMvsPM,FDR < 0.05))
-#saveRDS(ctrl_genes, "objects/CRS2025_Cycling_genes.rds")
+ctrl_genes <- rownames(subset(deas$stage.AMvsPM_Ctrl,FDR < 0.05))
+#saveRDS(ctrl_genes, "objects/CRS2025_CTRL_Cycling_genes.rds")
 ```
 
 ### Npas4, Ogg1, Per2, Xrcc1 and Clock corrected levels
