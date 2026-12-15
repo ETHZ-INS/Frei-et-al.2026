@@ -37,7 +37,7 @@ dev.off()
 ## Fig. 1H 
 ```{r}
 se <- readRDS("objects/CRS2025_polyA_salmon.SE.analysed.rds")
-ctrl_genes <- readRDS("objects/CRS2025_Cycling_genes.rds")
+ctrl_genes <- readRDS("objects/CRS2025_CTRL_Cycling_genes.rds")
 
 metadata(se)$anno_colors <- list(
   Group = c(
